@@ -1,45 +1,45 @@
 {
-  "gerado_em": "2026-12-08T22:37:56-03:00",
-  "duracao_s": 7,
-  "total_ativos": 1465,
-  "novos_hoje": 2,
+  "gerado_em": "2026-12-09T15:39:27-03:00",
+  "duracao_s": 5,
+  "total_ativos": 1410,
+  "novos_hoje": 84,
   "portais": {
     "VivaReal": {
       "ok": true,
-      "total": 38,
-      "ultimo_sucesso": "2026-12-08T22:37:49-03:00",
+      "total": 36,
+      "ultimo_sucesso": "2026-12-09T15:39:21-03:00",
       "erro": null
     },
     "QuintoAndar": {
       "ok": true,
-      "total": 138,
-      "ultimo_sucesso": "2026-12-08T22:37:53-03:00",
+      "total": 141,
+      "ultimo_sucesso": "2026-12-09T15:39:25-03:00",
       "erro": null
     },
     "Chaves na Mão": {
       "ok": true,
       "total": 22,
-      "ultimo_sucesso": "2026-12-08T22:37:54-03:00",
+      "ultimo_sucesso": "2026-12-09T15:39:26-03:00",
       "erro": null
     },
     "DF Imóveis": {
       "ok": true,
-      "total": 761,
-      "ultimo_sucesso": "2026-12-07T00:03:54-03:00",
+      "total": 763,
+      "ultimo_sucesso": "2026-12-09T15:38:58-03:00",
       "erro": null,
       "origem": "coleta local"
     },
     "OLX": {
       "ok": true,
-      "total": 568,
-      "ultimo_sucesso": "2026-12-07T00:03:54-03:00",
+      "total": 473,
+      "ultimo_sucesso": "2026-12-09T15:38:59-03:00",
       "erro": null,
       "origem": "coleta local"
     },
     "Wimoveis": {
       "ok": true,
-      "total": 591,
-      "ultimo_sucesso": "2026-12-07T00:03:54-03:00",
+      "total": 592,
+      "ultimo_sucesso": "2026-12-09T15:38:58-03:00",
       "erro": null,
       "origem": "coleta local"
     }
