@@ -1,25 +1,25 @@
 {
-  "gerado_em": "2026-12-17T13:08:24-03:00",
-  "duracao_s": 7,
-  "total_ativos": 1476,
-  "novos_hoje": 9,
+  "gerado_em": "2026-12-17T17:15:57-03:00",
+  "duracao_s": 5,
+  "total_ativos": 1473,
+  "novos_hoje": 2,
   "portais": {
     "VivaReal": {
       "ok": true,
-      "total": 34,
-      "ultimo_sucesso": "2026-12-17T13:08:16-03:00",
+      "total": 35,
+      "ultimo_sucesso": "2026-12-17T17:15:51-03:00",
       "erro": null
     },
     "QuintoAndar": {
       "ok": true,
-      "total": 160,
-      "ultimo_sucesso": "2026-12-17T13:08:20-03:00",
+      "total": 157,
+      "ultimo_sucesso": "2026-12-17T17:15:55-03:00",
       "erro": null
     },
     "Chaves na Mão": {
       "ok": true,
       "total": 22,
-      "ultimo_sucesso": "2026-12-17T13:08:22-03:00",
+      "ultimo_sucesso": "2026-12-17T17:15:56-03:00",
       "erro": null
     },
     "DF Imóveis": {
